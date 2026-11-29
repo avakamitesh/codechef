@@ -3,7 +3,7 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/sorting-new/SORTING01/problems/TSORT
-// Solved on: 2026-11-23T16:58:28.907Z
+// Solved on: 2026-11-29T15:31:59.893Z
 
 import java.util.*;
 
