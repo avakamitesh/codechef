@@ -2,8 +2,8 @@
 // Platform: codechef
 // Language: Java​
 // Verdict: Accepted
-// URL: https://www.codechef.com/practice/course/strings-new/STRINGSP01/problems/RPPS?tab=statement
-// Solved on: 2026-11-21T17:46:15.502Z
+// URL: https://www.codechef.com/practice/course/strings-new/STRINGSP01/problems/RPPS
+// Solved on: 2026-11-30T17:47:33.334Z
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
