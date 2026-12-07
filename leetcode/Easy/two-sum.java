@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/two-sum/
-// Solved on: 2026-12-06T15:08:25.612Z
+// Solved on: 2026-12-07T17:16:06.051Z
 
 class Solution {
     public int[] twoSum(int[] nums, int target) {
