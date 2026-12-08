@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/add-two-numbers/
-// Solved on: 2026-12-04T17:38:40.555Z
+// Solved on: 2026-12-08T16:05:49.417Z
 
 /**
  * Definition for singly-linked list.
