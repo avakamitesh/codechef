@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/valid-parentheses/
-// Solved on: 2026-11-27T19:32:49.828Z
+// Solved on: 2026-12-10T16:38:36.387Z
 
 import java.util.Stack;
 
