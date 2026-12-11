@@ -1,0 +1,24 @@
+// Problem: Tower Of Hanoi
+// Platform: geeksforgeeks
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.geeksforgeeks.org/problems/tower-of-hanoi-1587115621/1
+// Solved on: 2026-12-11T18:43:04.078Z
+
+
+class Solution {
+
+    public long towerOfHanoi(int N, int from, int to, int aux) {
+
+        if (N == 1) {
+            return 1;
+        }
+
+        long count1 = towerOfHanoi(N - 1, from, aux, to);
+
+
+        long count2 = towerOfHanoi(N - 1, aux, to, from);
+
+        return count1 + count2 + 1;
+    }
+}
