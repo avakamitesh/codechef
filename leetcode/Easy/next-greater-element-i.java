@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/next-greater-element-i/
-// Solved on: 2026-12-04T18:51:51.935Z
+// Solved on: 2026-12-11T17:32:20.596Z
 
 
 import java.util.*;
