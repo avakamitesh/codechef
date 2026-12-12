@@ -4,7 +4,7 @@
 // Language: java
 // Verdict: Accepted
 // URL: https://leetcode.com/problems/palindrome-number/
-// Solved on: 2026-12-03T15:43:43.374Z
+// Solved on: 2026-12-12T17:47:34.472Z
 
 class Solution {
     public boolean isPalindrome(int x) {
